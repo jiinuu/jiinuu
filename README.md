@@ -15,4 +15,4 @@ Department of Mathematical Data Science, **Hanyang University ERICA**.
 
 [jinpark6029@gmail.com](mailto:jinpark6029@gmail.com)
 
-[LinkedIn](https://www.linkedin.com/in/jinwoo-park-42b730278/)
+
